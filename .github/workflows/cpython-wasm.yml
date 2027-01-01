@@ -194,7 +194,7 @@ jobs:
 
       - name: "Deploy PR preview site"
         if: env.DEPLOY_CHANNEL == 'preview'
-        uses: peaceiris/actions-gh-pages@e9c66a37f080288a11235e32cbe2dc5fb3a679cc # v4
+        uses: peaceiris/actions-gh-pages@d0ee96cd2803280448e1611fc2cbf5fa32a8c470 # v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./site
@@ -206,7 +206,7 @@ jobs:
 
       - name: "Deploy stable site to gh-pages root"
         if: env.DEPLOY_CHANNEL == 'stable'
-        uses: peaceiris/actions-gh-pages@e9c66a37f080288a11235e32cbe2dc5fb3a679cc # v4
+        uses: peaceiris/actions-gh-pages@d0ee96cd2803280448e1611fc2cbf5fa32a8c470 # v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./site
